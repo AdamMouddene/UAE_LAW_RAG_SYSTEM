@@ -1,0 +1,13 @@
+﻿# corpus: never published (see handoff section 2)
+data/raw/
+data/processed/
+qdrant_db/
+
+# secrets and environment
+.env
+.venv/
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
