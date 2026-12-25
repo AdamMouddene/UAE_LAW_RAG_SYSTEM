@@ -36,6 +36,36 @@ page layout or because the PDF and the web page are worded differently.
 **Limits**
 
 - Article 1: two wrapped terms in the definitions table come out in the wrong order.
+  Corrected afterwards by an explicit rule in `src/parse.py`.
 - The spacing thresholds were tuned on this PDF. Another law needs its own check.
 - Digits and punctuation are covered by the CER on two articles only.
 - The English PDF has a few joined words (`thisclause`, `labormarket`), left as they are.
+
+## 2. Chunking: fixed size or by clause? (2026-12-25)
+
+**Question:** does cutting every 500 characters damage the law?
+
+**Method:** cut every article both ways and count cuts that fall inside a clause, and
+articles where a cut separates a rule from an exception that follows it ("unless",
+"except", "provided that" and Arabic equivalents). `python -m eval.chunk_comparison 9`
+
+| | Chunks | Cuts inside a clause | Articles with a rule split from its exception |
+|---|---|---|---|
+| English, fixed 500 | 189 | 115 | 10 |
+| English, by clause | 110 | 0 | 0 |
+| Arabic, fixed 500 | 146 | 72 | 5 |
+| Arabic, by clause | 94 | 0 | 0 |
+
+**Example:** in Article 9(3), a fixed-size cut puts the new employer's duty to compensate
+in one chunk and "unless agreed otherwise" in the next. The first chunk alone states the
+rule as absolute.
+
+**Chosen:** group whole clauses up to 1,200 characters. A longer single clause stays
+whole (only Article 25(1)). Every chunk carries the law title, article number and title,
+and repeats the sentence that introduces a list.
+
+**Limits:** this counts damage to the text. Whether it improves search is not measured
+yet. The exception words are a short list, so that column is a rough count.
+
+**Corrected source errors:** clause 5 of Article 29 is numbered 1 in the English PDF; the
+Arabic text has 5.

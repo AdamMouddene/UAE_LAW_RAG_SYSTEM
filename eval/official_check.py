@@ -22,7 +22,7 @@ EXPLAINED = {
     30: "wording differs: استنفادها (PDF) / استنفاذها (page)",
     51: "wording differs: page has an extra 'عن عمل'",
     71: "wording differs: 'بشأن بما' (PDF) / 'بشأن ما' (page)",
-    1: "OUR ERROR: two wrapped terms in the definitions table are out of order",
+    1: "wrapped terms in the definitions table, corrected later in src/parse.py",
 }
 
 
