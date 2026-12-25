@@ -92,3 +92,34 @@ something compared with other scores.
   best score of 0.447. Search never says "nothing found" by itself.
 - That useless 0.447 is higher than the best score for the Article 43 question (0.435), so
   a fixed cut-off on this score would be unreliable.
+
+## 4. Baseline scores for dense search (2026-12-25)
+
+**Test set:** `eval/gold.jsonl`, 100 questions: 80 with known correct articles, 20 that the
+law does not answer (used from Step 10). 30 are for tuning (dev), 70 for final numbers
+(test). Questions and labels were drafted by an LLM that read the English articles, then
+checked by a human.
+
+**Result** on the 56 answerable test questions, 95% interval in brackets,
+`python -m eval.retrieval --test`:
+
+| | n | Hit@5 | Recall@5 | MRR |
+|---|---|---|---|---|
+| All | 56 | 0.964 [0.91, 1.00] | 0.943 [0.88, 0.99] | 0.907 [0.84, 0.97] |
+| English | 28 | 1.000 | 0.976 [0.94, 1.00] | 0.955 [0.88, 1.00] |
+| Arabic | 28 | 0.929 [0.82, 1.00] | 0.911 [0.80, 1.00] | 0.859 [0.74, 0.97] |
+| Direct | 35 | 0.943 [0.86, 1.00] | 0.943 [0.86, 1.00] | 0.928 [0.83, 1.00] |
+| Everyday wording | 10 | 1.000 | 0.967 [0.90, 1.00] | 0.733 [0.53, 0.93] |
+| 2+ articles | 11 | 1.000 | 0.924 [0.82, 1.00] | 1.000 |
+
+**Reading it:**
+
+- The baseline is already strong, partly because the corpus is small: 5 results out of 74
+  articles. Expect lower scores with more laws.
+- The weakest number is MRR on everyday wording: the right article is found, but often not
+  first.
+- Little room is left on Hit@5 (2 misses in 56), so Steps 6 and 7 can hardly show a clear
+  gain there. MRR has more room.
+- The English and Arabic intervals overlap: this does not prove that Arabic is worse.
+- The only dev miss is "What does Article 43 say?". Misses on test questions were not
+  inspected, so they cannot influence later choices.

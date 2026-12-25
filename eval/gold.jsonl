@@ -1,0 +1,100 @@
+{"id": "q001", "lang": "en", "type": "direct", "split": "dev", "question": "What is the maximum probation period?", "gold": ["1541:9"]}
+{"id": "q002", "lang": "en", "type": "direct", "split": "dev", "question": "What does Article 43 say?", "gold": ["1541:43"]}
+{"id": "q003", "lang": "en", "type": "direct", "split": "test", "question": "How many hours a day can a company normally make its staff work?", "gold": ["1541:17"]}
+{"id": "q004", "lang": "en", "type": "direct", "split": "dev", "question": "How much extra do I get paid for overtime in the middle of the night?", "gold": ["1541:19"]}
+{"id": "q005", "lang": "en", "type": "direct", "split": "test", "question": "For how long can a contract ban someone from competing with their old employer?", "gold": ["1541:10"]}
+{"id": "q006", "lang": "en", "type": "direct", "split": "test", "question": "How much paid vacation do you get after a full year on the job?", "gold": ["1541:29"]}
+{"id": "q007", "lang": "en", "type": "direct", "split": "test", "question": "How long is maternity leave, and how much of it is fully paid?", "gold": ["1541:30"]}
+{"id": "q008", "lang": "en", "type": "direct", "split": "test", "question": "How many sick days can an employee take in a year?", "gold": ["1541:31"]}
+{"id": "q009", "lang": "en", "type": "direct", "split": "test", "question": "Is an employer allowed to make staff pay their own hiring costs?", "gold": ["1541:6"]}
+{"id": "q010", "lang": "en", "type": "direct", "split": "test", "question": "What is the youngest age at which someone can be hired?", "gold": ["1541:5"]}
+{"id": "q011", "lang": "en", "type": "direct", "split": "dev", "question": "How soon after a job ends does the final payment have to arrive?", "gold": ["1541:53"]}
+{"id": "q012", "lang": "en", "type": "direct", "split": "test", "question": "What are the shortest and longest notice periods a contract can set?", "gold": ["1541:43"]}
+{"id": "q013", "lang": "en", "type": "direct", "split": "test", "question": "How many days off do you get if your husband or wife dies?", "gold": ["1541:32"]}
+{"id": "q014", "lang": "en", "type": "direct", "split": "test", "question": "Does a job contract have to be in Arabic?", "gold": ["1541:66"]}
+{"id": "q015", "lang": "en", "type": "direct", "split": "dev", "question": "What is the most that can be taken out of a salary when there are several deductions?", "gold": ["1541:25"]}
+{"id": "q016", "lang": "en", "type": "direct", "split": "dev", "question": "Do employees have to pay court fees to sue their employer?", "gold": ["1541:55"]}
+{"id": "q017", "lang": "en", "type": "direct", "split": "test", "question": "How much money does a family receive when someone is killed by a work accident?", "gold": ["1541:37"]}
+{"id": "q018", "lang": "en", "type": "direct", "split": "dev", "question": "How long can someone be suspended while the company investigates them?", "gold": ["1541:40"]}
+{"id": "q019", "lang": "en", "type": "direct", "split": "dev", "question": "After leaving a job, how long can you stay in company housing?", "gold": ["1541:16"]}
+{"id": "q020", "lang": "en", "type": "direct", "split": "test", "question": "Is workplace bullying against the law?", "gold": ["1541:14"]}
+{"id": "q021", "lang": "en", "type": "direct", "split": "test", "question": "Which older labour law did this one replace?", "gold": ["1541:73"]}
+{"id": "q022", "lang": "en", "type": "direct", "split": "test", "question": "What is the fine for hiring someone who has no work permit?", "gold": ["1541:60"]}
+{"id": "q023", "lang": "en", "type": "direct", "split": "test", "question": "Are existing job contracts still valid when a company gets a new owner?", "gold": ["1541:48"]}
+{"id": "q024", "lang": "en", "type": "direct", "split": "test", "question": "How many hours can you work before you must get a break?", "gold": ["1541:18"]}
+{"id": "q025", "lang": "en", "type": "direct", "split": "test", "question": "Are government employees covered by this law?", "gold": ["1541:3"]}
+{"id": "q026", "lang": "ar", "type": "direct", "split": "dev", "question": "ما هو الحد الأقصى لفترة التجربة؟", "gold": ["1541:9"]}
+{"id": "q027", "lang": "ar", "type": "direct", "split": "test", "question": "كم يوم إجازة يحصل عليها الأب عند ولادة طفله؟", "gold": ["1541:32"]}
+{"id": "q028", "lang": "ar", "type": "direct", "split": "test", "question": "كيف تحسب مكافأة نهاية الخدمة للموظف الأجنبي؟", "gold": ["1541:51"]}
+{"id": "q029", "lang": "ar", "type": "direct", "split": "test", "question": "بعد كم سنة من ترك العمل يسقط حقي في رفع دعوى عمالية؟", "gold": ["1541:54"]}
+{"id": "q030", "lang": "ar", "type": "direct", "split": "test", "question": "هل يمكن تكليف الموظف بشغل غير المكتوب في عقده؟", "gold": ["1541:12"]}
+{"id": "q031", "lang": "ar", "type": "direct", "split": "test", "question": "ما هي الجزاءات التي تستطيع الشركة فرضها على موظف مخالف؟", "gold": ["1541:39"]}
+{"id": "q032", "lang": "ar", "type": "direct", "split": "test", "question": "هل يوم الراحة في الأسبوع مدفوع الأجر؟", "gold": ["1541:21"]}
+{"id": "q033", "lang": "ar", "type": "direct", "split": "dev", "question": "هل يمكن دفع الراتب بعملة غير الدرهم؟", "gold": ["1541:22"]}
+{"id": "q034", "lang": "ar", "type": "direct", "split": "test", "question": "من الجهة التي تقرر الحد الأدنى للأجور؟", "gold": ["1541:27"]}
+{"id": "q035", "lang": "ar", "type": "direct", "split": "test", "question": "متى بدأ العمل بهذا القانون؟", "gold": ["1541:74"]}
+{"id": "q036", "lang": "ar", "type": "direct", "split": "dev", "question": "ما الفرق بين الدوام الجزئي والعمل المرن؟", "gold": ["1541:7"]}
+{"id": "q037", "lang": "ar", "type": "direct", "split": "test", "question": "هل يمنع القانون التفرقة بين الموظفين بسبب الجنسية أو الدين؟", "gold": ["1541:4"]}
+{"id": "q038", "lang": "ar", "type": "direct", "split": "dev", "question": "كم يوم إجازة يأخذ الموظف الذي يدرس من أجل الامتحانات؟", "gold": ["1541:32"]}
+{"id": "q039", "lang": "ar", "type": "direct", "split": "dev", "question": "ما التعويض إذا اشتغل الموظف في يوم عطلة رسمية؟", "gold": ["1541:28"]}
+{"id": "q040", "lang": "ar", "type": "direct", "split": "test", "question": "متى لا يحصل المصاب في العمل على تعويض؟", "gold": ["1541:38"]}
+{"id": "q041", "lang": "ar", "type": "direct", "split": "test", "question": "من يدفع تذكرة رجوع الموظف إلى بلده بعد انتهاء عمله؟", "gold": ["1541:13"]}
+{"id": "q042", "lang": "ar", "type": "direct", "split": "dev", "question": "خلال كم يوم يجب تسليم مستحقات الموظف المتوفى إلى أهله؟", "gold": ["1541:15"]}
+{"id": "q043", "lang": "ar", "type": "direct", "split": "test", "question": "هل يجوز معاقبة الموظف مرتين على نفس الخطأ؟", "gold": ["1541:41"]}
+{"id": "q044", "lang": "ar", "type": "direct", "split": "test", "question": "ما الفرق بين الراتب الأساسي والأجر الكامل؟", "gold": ["1541:1"]}
+{"id": "q045", "lang": "ar", "type": "direct", "split": "dev", "question": "هل تحسب المدد في القانون بالهجري أم بالميلادي؟", "gold": ["1541:67"]}
+{"id": "q046", "lang": "ar", "type": "direct", "split": "test", "question": "ماذا تقول المادة 51؟", "gold": ["1541:51"]}
+{"id": "q047", "lang": "ar", "type": "direct", "split": "test", "question": "ما أقصى مبلغ للغرامة عندما تشمل المخالفة عددا كبيرا من العمال؟", "gold": ["1541:62"]}
+{"id": "q048", "lang": "ar", "type": "direct", "split": "test", "question": "هل يمكن تحويل موظف من راتب شهري إلى أجر باليوم أو بالساعة؟", "gold": ["1541:24"]}
+{"id": "q049", "lang": "ar", "type": "direct", "split": "test", "question": "ماذا يحدث لو ارتكبت الشركة نفس المخالفة مرة ثانية خلال سنة؟", "gold": ["1541:64"]}
+{"id": "q050", "lang": "ar", "type": "direct", "split": "test", "question": "هل يحق لمفتشي الوزارة دخول الشركات؟", "gold": ["1541:57"]}
+{"id": "q051", "lang": "en", "type": "everyday", "split": "dev", "question": "My boss fired me with no notice, what can I claim?", "gold": ["1541:43", "1541:44", "1541:47"]}
+{"id": "q052", "lang": "en", "type": "everyday", "split": "test", "question": "The company is keeping my passport, is that legal?", "gold": ["1541:13"]}
+{"id": "q053", "lang": "en", "type": "everyday", "split": "dev", "question": "My manager keeps insulting and threatening me, can I just walk out?", "gold": ["1541:14", "1541:45"]}
+{"id": "q054", "lang": "en", "type": "everyday", "split": "test", "question": "I haven't been paid my salary, what can I do about it?", "gold": ["1541:22", "1541:45", "1541:54"]}
+{"id": "q055", "lang": "en", "type": "everyday", "split": "test", "question": "I hurt my back lifting boxes at work, who pays the hospital?", "gold": ["1541:37"]}
+{"id": "q056", "lang": "en", "type": "everyday", "split": "dev", "question": "I'm pregnant and scared they'll let me go. Can they do that?", "gold": ["1541:30"]}
+{"id": "q057", "lang": "en", "type": "everyday", "split": "test", "question": "Can they stop me from joining a rival company after I quit?", "gold": ["1541:10"]}
+{"id": "q058", "lang": "en", "type": "everyday", "split": "test", "question": "I didn't show up for over a week, can they sack me on the spot?", "gold": ["1541:44"]}
+{"id": "q059", "lang": "ar", "type": "everyday", "split": "test", "question": "الشركة ما تبغي تعطيني شهادة خبرة، شو أسوي؟", "gold": ["1541:13"]}
+{"id": "q060", "lang": "ar", "type": "everyday", "split": "dev", "question": "أنا مريض من ثلاث أسابيع، بينزل راتبي كامل؟", "gold": ["1541:31"]}
+{"id": "q061", "lang": "ar", "type": "everyday", "split": "dev", "question": "يخلوني أشتغل ساعات زيادة وما يدفعون لي عليها، عادي؟", "gold": ["1541:19"]}
+{"id": "q062", "lang": "ar", "type": "everyday", "split": "test", "question": "بدي أترك الشغل وأنا لسه تحت التجربة، قبل كم يوم لازم أبلغهم؟", "gold": ["1541:9"]}
+{"id": "q063", "lang": "ar", "type": "everyday", "split": "test", "question": "خصموا من راتبي لأني كسرت جهاز في الشغل، يصير؟", "gold": ["1541:25"]}
+{"id": "q064", "lang": "ar", "type": "everyday", "split": "test", "question": "أبوي توفى، كم يوم إجازة آخذ؟", "gold": ["1541:32"]}
+{"id": "q065", "lang": "ar", "type": "everyday", "split": "test", "question": "بترك الشركة وعندي إجازات ما أخذتها، يدفعون لي عنها؟", "gold": ["1541:29"]}
+{"id": "q066", "lang": "en", "type": "multi", "split": "dev", "question": "How do unpaid leave days affect end-of-service pay?", "gold": ["1541:33", "1541:51"]}
+{"id": "q067", "lang": "en", "type": "multi", "split": "test", "question": "If I'm dismissed for serious misconduct, do I lose my gratuity?", "gold": ["1541:39", "1541:44", "1541:51"]}
+{"id": "q068", "lang": "en", "type": "multi", "split": "test", "question": "What do I get paid when my contract ends, and by when?", "gold": ["1541:51", "1541:53"]}
+{"id": "q069", "lang": "en", "type": "multi", "split": "test", "question": "My employer wants to end my contract while I'm on vacation. When does the notice start and how long is it?", "gold": ["1541:35", "1541:43"]}
+{"id": "q070", "lang": "en", "type": "multi", "split": "test", "question": "I was fired for complaining to the ministry. What compensation and other payments am I owed?", "gold": ["1541:43", "1541:47", "1541:51"]}
+{"id": "q071", "lang": "en", "type": "multi", "split": "test", "question": "How is a dispute between one worker and the company handled compared with a dispute involving the whole staff?", "gold": ["1541:54", "1541:56"]}
+{"id": "q072", "lang": "en", "type": "multi", "split": "test", "question": "What are the conditions for hiring a 16-year-old, and what is the fine for breaking them?", "gold": ["1541:5", "1541:60"]}
+{"id": "q073", "lang": "en", "type": "multi", "split": "dev", "question": "What does the family receive if a worker dies because of an accident at work, and who pays to send the body home?", "gold": ["1541:15", "1541:37"]}
+{"id": "q074", "lang": "ar", "type": "multi", "split": "dev", "question": "هل يمكن فصل موظف بسبب مرض طويل أو لأنه لم يعد لائقا صحيا؟", "gold": ["1541:31", "1541:46"]}
+{"id": "q075", "lang": "ar", "type": "multi", "split": "test", "question": "ما تعويض العمل في يوم الراحة الأسبوعية وفي العطلة الرسمية؟", "gold": ["1541:19", "1541:28"]}
+{"id": "q076", "lang": "ar", "type": "multi", "split": "test", "question": "كم يمكن أن تخصم الشركة من الراتب كعقوبة على مخالفة؟", "gold": ["1541:25", "1541:39"]}
+{"id": "q077", "lang": "ar", "type": "multi", "split": "test", "question": "ما عقوبة تقديم أوراق غير صحيحة لاستقدام عامل، وماذا لو تكرر ذلك؟", "gold": ["1541:59", "1541:64"]}
+{"id": "q078", "lang": "ar", "type": "multi", "split": "dev", "question": "هل يمكنني أخذ إجازة سنوية أو مرضية وأنا في فترة التجربة؟", "gold": ["1541:29", "1541:31"]}
+{"id": "q079", "lang": "ar", "type": "multi", "split": "test", "question": "متى يحرم الموظف الأجنبي من تصريح عمل جديد لمدة سنة؟", "gold": ["1541:9", "1541:50"]}
+{"id": "q080", "lang": "ar", "type": "multi", "split": "test", "question": "كيف يحسب أجر ومكافأة نهاية خدمة من يعمل بالقطعة؟", "gold": ["1541:23", "1541:51"]}
+{"id": "q081", "lang": "en", "type": "unanswerable", "split": "dev", "question": "What is the speed limit in Dubai?", "gold": []}
+{"id": "q082", "lang": "en", "type": "unanswerable", "split": "test", "question": "What is the minimum wage in dirhams?", "gold": []}
+{"id": "q083", "lang": "en", "type": "unanswerable", "split": "test", "question": "How many vacation days does a housemaid get?", "gold": []}
+{"id": "q084", "lang": "en", "type": "unanswerable", "split": "dev", "question": "How much does a golden visa cost?", "gold": []}
+{"id": "q085", "lang": "en", "type": "unanswerable", "split": "test", "question": "What is the corporate tax rate in the UAE?", "gold": []}
+{"id": "q086", "lang": "en", "type": "unanswerable", "split": "dev", "question": "By how much can my landlord raise the rent?", "gold": []}
+{"id": "q087", "lang": "en", "type": "unanswerable", "split": "test", "question": "How long is the probation period under DIFC employment law?", "gold": []}
+{"id": "q088", "lang": "en", "type": "unanswerable", "split": "test", "question": "How do I convert my foreign driving licence?", "gold": []}
+{"id": "q089", "lang": "en", "type": "unanswerable", "split": "test", "question": "How much does the unemployment insurance pay each month?", "gold": []}
+{"id": "q090", "lang": "en", "type": "unanswerable", "split": "test", "question": "How do I open a company in a free zone?", "gold": []}
+{"id": "q091", "lang": "ar", "type": "unanswerable", "split": "test", "question": "كم عدد ساعات العمل اليومية في رمضان؟", "gold": []}
+{"id": "q092", "lang": "ar", "type": "unanswerable", "split": "dev", "question": "كم تكلفة إصدار تأشيرة عمل؟", "gold": []}
+{"id": "q093", "lang": "ar", "type": "unanswerable", "split": "test", "question": "ما عقوبة القيادة تحت تأثير الكحول؟", "gold": []}
+{"id": "q094", "lang": "ar", "type": "unanswerable", "split": "test", "question": "كم نسبة ضريبة القيمة المضافة؟", "gold": []}
+{"id": "q095", "lang": "ar", "type": "unanswerable", "split": "dev", "question": "كم يوم عطلة عيد الفطر هذا العام؟", "gold": []}
+{"id": "q096", "lang": "ar", "type": "unanswerable", "split": "test", "question": "ما الغرامة على الشركة التي لا تحقق نسبة التوطين المطلوبة؟", "gold": []}
+{"id": "q097", "lang": "ar", "type": "unanswerable", "split": "test", "question": "كم نسبة اشتراك المواطن في التقاعد من راتبه؟", "gold": []}
+{"id": "q098", "lang": "ar", "type": "unanswerable", "split": "test", "question": "متى يحق للمؤجر إخلاء المستأجر؟", "gold": []}
+{"id": "q099", "lang": "ar", "type": "unanswerable", "split": "dev", "question": "ما هي إجراءات الطلاق في الإمارات؟", "gold": []}
+{"id": "q100", "lang": "ar", "type": "unanswerable", "split": "test", "question": "ما هو رقم هاتف وزارة الموارد البشرية؟", "gold": []}
