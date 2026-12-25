@@ -69,3 +69,26 @@ yet. The exception words are a short list, so that column is a rough count.
 
 **Corrected source errors:** clause 5 of Article 29 is numbered 1 in the English PDF; the
 Arabic text has 5.
+
+## 3. Dense search baseline (2026-12-25)
+
+**Do translations land close together?** Cosine similarity with BGE-M3,
+`python -m eval.similarity_demo`:
+
+| | Probation (EN) | Probation (AR) | Unrelated (EN) |
+|---|---|---|---|
+| "How long is probation?" (EN) | 1.000 | 0.798 | 0.264 |
+| Same question in Arabic | 0.798 | 1.000 | 0.286 |
+
+Yes. Even two English sentences on unrelated subjects score 0.26, so a score only means
+something compared with other scores.
+
+**First questions** (`python -m src.search "..."`), a look and not a measurement:
+
+- Probation period, in English and in Arabic: Article 9 is first both times.
+- "What does Article 43 say?": Article 43 is **not** in the top 5. Dense search captures
+  meaning, and an article number has almost none.
+- "What is the speed limit in Dubai?" (not in the corpus): results still come back, with a
+  best score of 0.447. Search never says "nothing found" by itself.
+- That useless 0.447 is higher than the best score for the Article 43 question (0.435), so
+  a fixed cut-off on this score would be unreliable.
